@@ -1,7 +1,7 @@
 
-/* ==============================
-   GLOBAL STYLING
-============================== */
+/* =====================================
+   1. GLOBAL STYLING
+===================================== */
 
 * {
     margin: 0;
@@ -12,19 +12,19 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f8f7ff;
-    color: #29243b;
+    background: #faf9ff;
+    color: #302b3d;
     line-height: 1.7;
 }
 
-/* ==============================
-   NAVIGATION BAR
-============================== */
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
 
 header {
     background: #ffffff;
-    padding: 18px 8%;
-    box-shadow: 0 3px 15px rgba(50, 30, 90, 0.08);
+    padding: 20px 7%;
+    box-shadow: 0 3px 18px rgba(80, 50, 130, 0.08);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -38,34 +38,43 @@ nav {
     gap: 15px;
 }
 
+/* Portfolio Name */
+
 .logo {
-    font-size: 27px;
-    font-weight: bold;
+    font-size: 25px;
+    font-weight: 700;
     color: #7041c7;
+    letter-spacing: 0.5px;
 }
+
+/* Navigation Links */
 
 nav ul {
     display: flex;
     list-style: none;
-    gap: 25px;
+    gap: 12px;
     flex-wrap: wrap;
 }
 
 nav ul li a {
     text-decoration: none;
-    color: #39334a;
+    color: #60458b;
     font-size: 15px;
     font-weight: 600;
-    transition: 0.3s;
+    padding: 9px 15px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
 }
 
 nav ul li a:hover {
-    color: #8755dc;
+    background: #eee7ff;
+    color: #7041c7;
+    box-shadow: 0 3px 10px rgba(112, 65, 199, 0.12);
 }
 
-/* ==============================
-   HOME SECTION
-============================== */
+/* =====================================
+   3. HOME SECTION
+===================================== */
 
 #home {
     min-height: 90vh;
@@ -74,11 +83,12 @@ nav ul li a:hover {
     align-items: center;
     text-align: center;
     padding: 65px 20px;
+
     background: linear-gradient(
         135deg,
-        #f1ebff,
+        #eee7ff,
         #ffffff,
-        #eee8ff
+        #f4efff
     );
 }
 
@@ -86,7 +96,7 @@ nav ul li a:hover {
     max-width: 750px;
 }
 
-/* PROFILE IMAGE */
+/* Profile Picture */
 
 .profile-image {
     margin-bottom: 25px;
@@ -99,13 +109,18 @@ nav ul li a:hover {
     border-radius: 50%;
     border: 5px solid #ffffff;
     box-shadow: 0 5px 25px rgba(112, 65, 199, 0.25);
+    transition: 0.3s ease;
 }
 
-/* HOME TEXT */
+.profile-image img:hover {
+    transform: scale(1.05);
+}
+
+/* Home Text */
 
 .home-content h3 {
     font-size: 22px;
-    color: #7951c7;
+    color: #8054cf;
     margin-bottom: 5px;
 }
 
@@ -113,6 +128,7 @@ nav ul li a:hover {
     font-size: 46px;
     color: #302347;
     margin-bottom: 5px;
+    font-weight: 700;
 }
 
 .home-content h2 {
@@ -127,28 +143,28 @@ nav ul li a:hover {
     margin-bottom: 28px;
 }
 
-/* BUTTON */
+/* Project Button */
 
 .btn {
     display: inline-block;
     background: #7950cf;
-    color: white;
-    padding: 12px 28px;
+    color: #ffffff;
+    padding: 12px 30px;
     border-radius: 30px;
     text-decoration: none;
     font-weight: 600;
-    transition: 0.3s;
+    transition: 0.3s ease;
     box-shadow: 0 5px 15px rgba(121, 80, 207, 0.2);
 }
 
 .btn:hover {
     background: #5e35ae;
-    transform: translateY(-3px);
+    transform: translateY(-4px);
 }
 
-/* ==============================
-   COMMON SECTION STYLING
-============================== */
+/* =====================================
+   4. COMMON SECTION STYLING
+===================================== */
 
 section:not(#home) {
     padding: 75px 10%;
@@ -172,9 +188,9 @@ section:not(#home) h2::after {
     border-radius: 10px;
 }
 
-/* ==============================
-   ABOUT SECTION
-============================== */
+/* =====================================
+   5. ABOUT SECTION
+===================================== */
 
 #about {
     background: #ffffff;
@@ -187,9 +203,9 @@ section:not(#home) h2::after {
     color: #625d70;
 }
 
-/* ==============================
-   SKILLS SECTION
-============================== */
+/* =====================================
+   6. SKILLS SECTION
+===================================== */
 
 #skills {
     background: #f4f0ff;
@@ -210,7 +226,7 @@ section:not(#home) h2::after {
     font-weight: 600;
     border: 1px solid #e5dafa;
     box-shadow: 0 4px 12px rgba(70, 40, 120, 0.06);
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .skills-container div:hover {
@@ -219,9 +235,9 @@ section:not(#home) h2::after {
     transform: translateY(-5px);
 }
 
-/* ==============================
-   PROJECTS SECTION
-============================== */
+/* =====================================
+   7. PROJECTS SECTION
+===================================== */
 
 #projects {
     background: #ffffff;
@@ -229,7 +245,10 @@ section:not(#home) h2::after {
 
 .project-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
     gap: 25px;
 }
 
@@ -239,12 +258,13 @@ section:not(#home) h2::after {
     border-radius: 16px;
     border: 1px solid #e9e0fb;
     box-shadow: 0 5px 18px rgba(70, 40, 120, 0.07);
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .project-card:hover {
     transform: translateY(-7px);
     box-shadow: 0 10px 25px rgba(70, 40, 120, 0.13);
+    border-color: #b99aee;
 }
 
 .project-card h3 {
@@ -258,9 +278,9 @@ section:not(#home) h2::after {
     font-size: 15px;
 }
 
-/* ==============================
-   EDUCATION SECTION
-============================== */
+/* =====================================
+   8. EDUCATION SECTION
+===================================== */
 
 #education {
     background: #f4f0ff;
@@ -277,9 +297,9 @@ section:not(#home) h2::after {
     font-size: 16px;
 }
 
-/* ==============================
-   CONTACT SECTION
-============================== */
+/* =====================================
+   9. CONTACT SECTION
+===================================== */
 
 #contact {
     background: #ffffff;
@@ -294,6 +314,7 @@ section:not(#home) h2::after {
     color: #7950cf;
     text-decoration: none;
     font-weight: 600;
+    transition: 0.3s;
 }
 
 #contact a:hover {
@@ -301,21 +322,23 @@ section:not(#home) h2::after {
     text-decoration: underline;
 }
 
-/* ==============================
-   FOOTER
-============================== */
+/* =====================================
+   10. FOOTER
+===================================== */
 
 footer {
     background: #302347;
     color: #ffffff;
     text-align: center;
-    padding: 28px 15px;
+    padding: 30px 15px;
 }
 
 footer p {
     font-size: 14px;
     margin-bottom: 12px;
 }
+
+/* GitHub and LinkedIn Links */
 
 .social-links {
     margin-top: 12px;
@@ -327,7 +350,7 @@ footer p {
     text-decoration: none;
     margin: 0 15px;
     font-weight: 600;
-    transition: 0.3s;
+    transition: 0.3s ease;
 }
 
 .social-links a:hover {
@@ -335,9 +358,9 @@ footer p {
     transform: translateY(-3px);
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-============================== */
+/* =====================================
+   11. RESPONSIVE DESIGN
+===================================== */
 
 @media (max-width: 768px) {
 
@@ -351,11 +374,16 @@ footer p {
 
     nav ul {
         justify-content: center;
-        gap: 12px 18px;
+        gap: 10px;
     }
 
     nav ul li a {
         font-size: 13px;
+        padding: 7px 11px;
+    }
+
+    .logo {
+        font-size: 23px;
     }
 
     .home-content h1 {
@@ -384,6 +412,8 @@ footer p {
     }
 }
 
+/* Small Mobile Screens */
+
 @media (max-width: 400px) {
 
     .home-content h1 {
@@ -391,10 +421,14 @@ footer p {
     }
 
     nav ul {
-        gap: 10px;
+        gap: 8px;
     }
 
     .skills-container div {
         padding: 10px 16px;
+    }
+
+    .social-links a {
+        margin: 0 8px;
     }
 }
